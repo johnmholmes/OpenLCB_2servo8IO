@@ -1,5 +1,7 @@
 # LCC ESP32 2 Servo & 8 I/O Basic Controller
 
+## Do not use version 4 of the ESP32 board manager it will cause the sketch to fail under Can Bus
+
 An OpenLCB / LCC (Layout Command Control) firmware implementation optimized for model railway automation. Developed for the **ESP32 DevKit 1** combined with the **SN65HVD230** transceiver module, this project uses the OpenLCB Single Thread Library to control two turnout servos and 8 multi-configurable Input/Output pins.
 
 ---
